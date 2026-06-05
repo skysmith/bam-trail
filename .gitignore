@@ -1,0 +1,10 @@
+node_modules/
+dist/
+data/
+outputs/
+work/
+.vercel/
+.DS_Store
+*.log
+.env
+.env.*

@@ -1,0 +1,36 @@
+{
+  "name": "bam-trail",
+  "version": "1.0.0",
+  "description": "A retro browser road-trip game about recovering a brick collection.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "keywords": ["browser-game", "retro", "single-player", "react", "typescript", "vite"],
+  "author": "",
+  "license": "MIT",
+  "homepage": "https://bam-trail.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/skysmith/bam-trail.git"
+  },
+  "bugs": {
+    "url": "https://github.com/skysmith/bam-trail/issues"
+  },
+  "dependencies": {
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "@types/react": "^19.2.16",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.2",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.16",
+    "vitest": "^4.1.8"
+  }
+}
